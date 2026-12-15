@@ -1,0 +1,8 @@
+[package]
+name = "pandion-parse-datadog"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Pure, bounded Datadog HTTP payload parser producing canonical pandion batches"
+
+[dependencies]
